@@ -132,7 +132,7 @@ water balance) carries potential ET at about half the FAO-56 value.
 
 ## 2. Water density evaluates to 0.000997 instead of 997 kg/m³
 
-**Status: open in this fork. Upstream report drafted, not posted.**
+**Status: open in this fork. Recorded in this fork only; not reported upstream.**
 
 Line references checked on `dev-msf` at `e9bb7f1` (2026-12-02).
 
@@ -252,5 +252,5 @@ Not fixed here, and no code or test has been changed. The fix is one line —
 divide instead of multiply, and `0.997 / 0.001` is exactly `997.0` in
 IEEE-754 double, so it needs no literal — but it cannot land alone:
 `test_handler.py:325` and the `handler.py:334` docstring have to change with
-it. An upstream issue is drafted and **not posted**; this entry records the
-defect in the fork in the meantime.
+it. As agreed, the defect is recorded in this fork only; it is not reported
+upstream.
