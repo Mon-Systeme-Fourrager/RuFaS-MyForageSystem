@@ -134,6 +134,8 @@ water balance) carries potential ET at about half the FAO-56 value.
 
 **Status: open in this fork. Upstream report drafted, not posted.**
 
+Line references checked on `dev-msf` at `e9bb7f1` (2026-12-02).
+
 ### In plain terms
 
 The constant that stands for the density of water is a million times too
@@ -235,9 +237,14 @@ which quantities are wrong and why, not by how much any reported output moves.
 ### Origin
 
 Introduced with the constant itself, in upstream commit `e784d9ad0`
-(2022-09-16, "Added classes for manure data, constants, extended enum"). The
-expression has not been edited since; the 2026-06-03 commit that touched the
-file only reformatted it.
+(2022-09-16, "Added classes for manure data, constants, extended enum"), in
+`RUFAS/routines/manure/constants/constants.py`. Commit `74612a557`
+(2025-07-30) moved it to `RUFAS/user_constants.py` and wrote the operand as
+`GeneralConstants.LITERS_TO_CUBIC_METERS`; the multiplication itself has never
+changed. That commit also removed a test that asserted the wrong value
+(`test_general_constants.py`, `== approx(0.997 * 0.001)`). The two 2026-06-03
+commits that touched the file (`950188883`, `64e6c4bb0`) did not change these
+lines.
 
 ### Status and next step
 
